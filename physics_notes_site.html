@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics Notes</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f7fa;
+        margin: 0;
+        padding: 0;
+        color: #333;
+    }
+    header {
+        background-color: #2a4d69;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+    }
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+    section {
+        background-color: #fff;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+        color: #2a4d69;
+    }
+    .formula {
+        background-color: #eef3f7;
+        padding: 10px;
+        border-left: 4px solid #2a4d69;
+        font-family: monospace;
+        margin: 10px 0;
+    }
+    ul {
+        margin: 0;
+        padding-left: 20px;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Physics Problem Explanations</h1>
+    </header>
+    <div class="container">
+        <section>
+            <h2>1. Average Velocity Problem</h2>
+            <p><strong>Given:</strong></p>
+            <ul>
+                <li>Acceleration a(t) = 2 m/s² for 0 ≤ t < 1 s.</li>
+                <li>Acceleration a(t) = 0 for 1 ≤ t ≤ 2 s.</li>
+                <li>Initial velocity v₀ = 0 m/s.</li>
+            </ul>
+            <p><strong>Step-by-step solution:</strong></p>
+            <ol>
+                <li>From 0 to 1 s: v = 0 + (2)(1) = 2 m/s at t = 1 s.</li>
+                <li>Displacement (0 → 1 s) = (1/2)(2)(1²) = 1 m.</li>
+                <li>From 1 to 2 s: v = 2 m/s, so displacement = (2)(1) = 2 m.</li>
+                <li>Total displacement = 1 m + 2 m = 3 m.</li>
+                <li>Average velocity = total displacement / total time = 3 m / 2 s = 1.5 m/s.</li>
+            </ol>
+            <p><strong>Conclusion:</strong> Average velocity is <em>1.5 m/s</em>, which is less than 2 m/s. Correct answer: <strong>B</strong>.</p>
+            <p><strong>Why other options are incorrect:</strong></p>
+            <ul>
+                <li><strong>A:</strong> Incorrect velocity timeline.</li>
+                <li><strong>C:</strong> Incorrect average velocity value.</li>
+                <li><strong>D:</strong> Confuses average acceleration with average velocity.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>2. Displacement When Acceleration is Zero</h2>
+            <p>If acceleration a = 0:</p>
+            <div class="formula">Δx = v₀ × Δt</div>
+            <p>Velocity remains constant, and displacement is simply the product of velocity and time. If acceleration is not zero, the displacement must be calculated using average velocity:</p>
+            <div class="formula">Δx = v<sub>avg</sub> × Δt</div>
+            <p>Example: In the previous problem, during 1–2 s, a = 0 and v = 2 m/s, so displacement = (2)(1) = 2 m.</p>
+        </section>
+        <section>
+            <h2>3. Graph Interpretation</h2>
+            <p>The graph represents:</p>
+            <ul>
+                <li>0 → 1 s: a = 2 m/s², velocity increases from 0 to 2 m/s.</li>
+                <li>1 → 2 s: a = 0, velocity constant at 2 m/s.</li>
+            </ul>
+            <p>Displacements:</p>
+            <div class="formula">x₁ = 1 m,  x₂ = 2 m,  x<sub>total</sub> = 3 m</div>
+            <p>Average velocity over the 2 s interval:</p>
+            <div class="formula">v<sub>avg</sub> = 3 / 2 = 1.5 m/s</div>
+            <p>Conclusion: Average velocity is less than 2 m/s. Correct answer: <strong>B</strong>.</p>
+        </section>
+    </div>
+</body>
+</html>
